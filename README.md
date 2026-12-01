@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/queue` v0.4.0. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/queue. Published 2026-11-23 with provenance https://www.npmjs.com/package/@arki/queue/v/0.4.0#provenance.
+Read-only mirror of `@arki/queue` v0.4.1. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/queue. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/queue/v/0.4.1#provenance.
 
 # @arki/queue
 
